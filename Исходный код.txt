@@ -1,0 +1,25 @@
+while (1) {
+        // Опрос кнопки K1 -> управление LED1
+        if (PORT_ReadInputDataBit(KEYS_PORT, KEY1_PIN) == RESET)
+            LED_PORT->SETTX = LED1_PIN;
+        else
+            LED_PORT->CLRTX = LED1_PIN;
+
+        // Опрос кнопки K2 -> управление LED2
+        if (PORT_ReadInputDataBit(KEYS_PORT, KEY2_PIN) == RESET)
+            LED_PORT->SETTX = LED2_PIN;
+        else
+            LED_PORT->CLRTX = LED2_PIN;
+
+        // Опрос кнопки K3 -> управление LED3
+        if (PORT_ReadInputDataBit(KEYS_PORT, KEY3_PIN) == RESET)
+            LED_PORT->SETTX = LED3_PIN;
+        else
+            LED_PORT->CLRTX = LED3_PIN;
+
+        // Опрос кнопки K4 -> управление LED4
+        if (PORT_ReadInputDataBit(KEYS_PORT, KEY4_PIN) == RESET)
+            LED_PORT->SETTX = LED4_PIN;
+        else
+            LED_PORT->CLRTX = LED4_PIN;
+    }
